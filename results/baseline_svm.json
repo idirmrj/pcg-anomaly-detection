@@ -1,0 +1,16 @@
+{
+  "modele": "MFCC (13 + deltas, moyenne/écart-type) + SVM RBF",
+  "n_features": 52,
+  "seuil": -0.0271,
+  "val": {
+    "Se": 0.8721,
+    "Sp": 0.8812,
+    "MAcc": 0.8766
+  },
+  "test": {
+    "Se": 0.8023,
+    "Sp": 0.8786,
+    "MAcc": 0.8405
+  },
+  "n_support_vectors": 815
+}
