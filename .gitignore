@@ -1,0 +1,23 @@
+# Données (trop lourdes pour git, se récupèrent avec scripts/download_data.py)
+data/*
+!data/README.md
+
+# Modèles entraînés
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Divers
+.DS_Store
+.vscode/
+.idea/
