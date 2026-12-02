@@ -1,5 +1,5 @@
 {
-  "modele": "MFCC (13 + deltas, moyenne/écart-type) + SVM RBF",
+  "modele": "MFCC (13 + deltas, moyenne/Ã©cart-type) + SVM RBF",
   "n_features": 52,
   "seuil": -0.0271,
   "val": {

@@ -79,7 +79,7 @@ def main() -> None:
 
     out = C.RESULTS_DIR / "baseline_svm.json"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(results, indent=2, ensure_ascii=False))
+    out.write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(results, indent=2, ensure_ascii=False))
     print(f"\n-> {out}")
 
