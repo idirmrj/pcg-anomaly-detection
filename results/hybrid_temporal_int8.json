@@ -1,0 +1,35 @@
+{
+  "modele": "hybrid_temporal",
+  "float32": {
+    "poids_ko": 81.0,
+    "taille_fichier_ko": 89.6,
+    "seuil": 0.5979,
+    "val": {
+      "Se": 0.9651,
+      "Sp": 0.8348,
+      "MAcc": 0.8999
+    },
+    "test": {
+      "Se": 0.9186,
+      "Sp": 0.8121,
+      "MAcc": 0.8654
+    }
+  },
+  "int8": {
+    "poids_ko": 30.4,
+    "taille_fichier_ko": 78.1,
+    "seuil": 0.5961,
+    "val": {
+      "Se": 0.9651,
+      "Sp": 0.829,
+      "MAcc": 0.8971
+    },
+    "test": {
+      "Se": 0.9302,
+      "Sp": 0.8121,
+      "MAcc": 0.8712
+    }
+  },
+  "perte_macc_test": -0.0058,
+  "ecart_proba_moyen": 0.0023
+}

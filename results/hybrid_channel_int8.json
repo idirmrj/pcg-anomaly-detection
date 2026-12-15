@@ -1,0 +1,35 @@
+{
+  "modele": "hybrid_channel",
+  "float32": {
+    "poids_ko": 102.8,
+    "taille_fichier_ko": 111.1,
+    "seuil": 0.56,
+    "val": {
+      "Se": 0.9767,
+      "Sp": 0.8667,
+      "MAcc": 0.9217
+    },
+    "test": {
+      "Se": 0.8721,
+      "Sp": 0.8728,
+      "MAcc": 0.8725
+    }
+  },
+  "int8": {
+    "poids_ko": 35.7,
+    "taille_fichier_ko": 74.0,
+    "seuil": 0.4952,
+    "val": {
+      "Se": 1.0,
+      "Sp": 0.8406,
+      "MAcc": 0.9203
+    },
+    "test": {
+      "Se": 0.9186,
+      "Sp": 0.8497,
+      "MAcc": 0.8842
+    }
+  },
+  "perte_macc_test": -0.0117,
+  "ecart_proba_moyen": 0.0041
+}

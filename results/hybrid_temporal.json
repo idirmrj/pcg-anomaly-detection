@@ -1,0 +1,120 @@
+{
+  "modele": "hybrid_temporal",
+  "distillation": null,
+  "parametres": 21089,
+  "taille_float32_ko": 82.4,
+  "taille_int8_ko_estimee": 20.6,
+  "macs_par_fenetre": 2654560,
+  "seuil": 0.5979,
+  "val": {
+    "Se": 0.9651,
+    "Sp": 0.8348,
+    "MAcc": 0.8999
+  },
+  "test": {
+    "Se": 0.9186,
+    "Sp": 0.8121,
+    "MAcc": 0.8654
+  },
+  "meilleure_epoch": 7,
+  "reglages": {
+    "model": "hybrid_temporal",
+    "name": "hybrid_temporal",
+    "teacher": null,
+    "T": 2.0,
+    "alpha": 0.5,
+    "epochs": 40,
+    "k": 4,
+    "batch": 64,
+    "lr": 0.001,
+    "patience": 10,
+    "seed": 42
+  },
+  "historique": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6956,
+      "val_macc": 0.8783
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5628,
+      "val_macc": 0.8855
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4994,
+      "val_macc": 0.8869
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4784,
+      "val_macc": 0.8797
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4753,
+      "val_macc": 0.8884
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4614,
+      "val_macc": 0.884
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4441,
+      "val_macc": 0.8999
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.4221,
+      "val_macc": 0.8826
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4023,
+      "val_macc": 0.8913
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3976,
+      "val_macc": 0.8942
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3901,
+      "val_macc": 0.8869
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3844,
+      "val_macc": 0.8811
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.3844,
+      "val_macc": 0.8955
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.3771,
+      "val_macc": 0.8766
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.3649,
+      "val_macc": 0.8855
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.362,
+      "val_macc": 0.8898
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.3618,
+      "val_macc": 0.8883
+    }
+  ]
+}

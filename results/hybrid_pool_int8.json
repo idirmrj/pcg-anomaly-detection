@@ -1,0 +1,35 @@
+{
+  "modele": "hybrid_pool",
+  "float32": {
+    "poids_ko": 37.5,
+    "taille_fichier_ko": 42.9,
+    "seuil": 0.4956,
+    "val": {
+      "Se": 0.9535,
+      "Sp": 0.8812,
+      "MAcc": 0.9173
+    },
+    "test": {
+      "Se": 0.8721,
+      "Sp": 0.8757,
+      "MAcc": 0.8739
+    }
+  },
+  "int8": {
+    "poids_ko": 15.0,
+    "taille_fichier_ko": 39.6,
+    "seuil": 0.5006,
+    "val": {
+      "Se": 0.9535,
+      "Sp": 0.8812,
+      "MAcc": 0.9173
+    },
+    "test": {
+      "Se": 0.8605,
+      "Sp": 0.8757,
+      "MAcc": 0.8681
+    }
+  },
+  "perte_macc_test": 0.0058,
+  "ecart_proba_moyen": 0.0031
+}

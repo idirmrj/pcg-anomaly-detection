@@ -1,0 +1,34 @@
+{
+  "modele": "dscnn",
+  "float32": {
+    "poids_ko": 37.3,
+    "taille_fichier_ko": 42.2,
+    "seuil": 0.5089,
+    "val": {
+      "Se": 0.9651,
+      "Sp": 0.8435,
+      "MAcc": 0.9043
+    },
+    "test": {
+      "Se": 0.8953,
+      "Sp": 0.8497,
+      "MAcc": 0.8725
+    }
+  },
+  "int8": {
+    "poids_ko": 14.9,
+    "taille_fichier_ko": 35.6,
+    "seuil": 0.5238,
+    "val": {
+      "Se": 0.9535,
+      "Sp": 0.858,
+      "MAcc": 0.9057
+    },
+    "test": {
+      "Se": 0.8953,
+      "Sp": 0.8526,
+      "MAcc": 0.874
+    }
+  },
+  "perte_macc_test": -0.0015
+}
